@@ -8,6 +8,6 @@ POO, Verão 2017-2018, Calendário de Discussões
 ## 20-julho, sexta-feira
 
 * 18h30-19h30: [livre]
-* 19h30-20h30: [livre]
+* 19h30-20h30: G12, Diogo Teixeira
 * 20h30-21h30: G06, Marco Borges
 * 21h30-22h30: [livre]
