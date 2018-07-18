@@ -3,7 +3,7 @@ POO, Verão 2017-2018, Calendário de Discussões
 ## 19-julho, quinta-feira
 
 * 21h15-22h15: G13, André Martins, Wilson Ribeiro
-* 22h15-23h15: [livre]
+* 22h15-23h15: G02, Andre Silva, Bruno Mota
 
 ## 20-julho, sexta-feira
 
